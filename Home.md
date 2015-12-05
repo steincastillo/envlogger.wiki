@@ -1,6 +1,6 @@
 # Envlogger
 
-## Short Description:
+## Short Description
 Read temperature, barometric pressure and humidity from the raspberry pi sense hat and log the results in a text file
 
 ## What does it do?
@@ -9,3 +9,8 @@ Envlogger reads the environment variables (temperature, barometric pressure and 
 The program will give the user control over the sampling frequency and number of samples. 
 
 Also, a program to analyze the log files is included as part of this project.
+
+## What do you need?
+* Raspberry pi
+* sense hat (more info: https://www.raspberrypi.org/learning/getting-started-with-the-sense-hat/)
+
