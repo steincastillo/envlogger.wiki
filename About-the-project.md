@@ -1,3 +1,9 @@
-I started this project to learn about python and physical computing. It is intended to be a learning exercise more than anything else.
+# A learning experience
 
-This was my firs experience developing in python and took some fiddling with the language, functions and file management 
+I started this project as a learning exercise for python and basic physical computing. I have found python is a really powerful programming language and not very hard to learn (it took me about a week to put these programs together).
+
+At the same time, it was a great opportunity to learn about Linux (raspbian), git and the capabilities of a system that looks small in size but is really powerful.
+
+I hope that this simple programs help you in your learning journey.
+
+-stein
