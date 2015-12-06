@@ -6,4 +6,6 @@ At the same time, it was a great opportunity to learn about Linux (raspbian), gi
 
 I hope that this simple programs help you in your learning journey.
 
+have a suggestion, question or comment? drop me a note
+
 -stein
